@@ -80,6 +80,21 @@ nook python --dry-run
 go install github.com/Minesto23/Nook/cmd/nook@latest
 ```
 
+`go install` places the `nook` binary in `$(go env GOPATH)/bin` (by default `~/go/bin`). If your shell reports `command not found` or `Unknown command: nook`, make sure that directory is in your `PATH`:
+
+```bash
+# Bash (add to ~/.bashrc)
+export PATH="$(go env GOPATH)/bin:$PATH"
+
+# Zsh (add to ~/.zshrc)
+export PATH="$(go env GOPATH)/bin:$PATH"
+
+# Fish (persists automatically)
+fish_add_path ~/go/bin
+# Or, if you use a custom GOPATH:
+fish_add_path (go env GOPATH)/bin
+```
+
 ### Build from source
 
 ```bash
@@ -91,6 +106,23 @@ go build -ldflags "-X main.version=dev" -o nook ./cmd/nook
 ### Verify your setup
 
 ```bash
+nook doctor
+```
+
+If `nook doctor` reports **`Your user lacks permission to access the Docker socket`** on Linux, your user is not yet in the `docker` group (which owns `/var/run/docker.sock`). Grant access without `sudo`:
+
+```bash
+# Add your user to the docker group
+sudo usermod -aG docker $USER
+
+# Apply the change: log out and back in (recommended),
+# or reload your group in the current shell:
+newgrp docker
+
+# If the Docker daemon is not running yet:
+sudo systemctl enable --now docker
+
+# Re-run diagnostics
 nook doctor
 ```
 
