@@ -1,0 +1,10 @@
+description: Node.js LTS
+image: node:lts
+shell: bash
+env:
+  NPM_CONFIG_CACHE: /home/nook/.npm
+cache_volumes:
+  - nook-npm:/home/nook/.npm
+snapshot:
+  npm: npm ls -g --depth=0 --json
+  apt: apt-mark showmanual

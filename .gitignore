@@ -1,0 +1,20 @@
+# Binaries
+nook
+bin/
+dist/
+
+# Test & coverage
+*.test
+*.out
+coverage.html
+
+# Local environment secrets
+.nook.env
+.nook.yaml.tmp
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store

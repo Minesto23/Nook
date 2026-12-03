@@ -1,0 +1,22 @@
+# Example user profiles file (~/.config/nook/profiles.yaml)
+profiles:
+  python-ml:
+    description: Python with data science tools
+    extends: python
+    image: python:3.12
+    env:
+      PYTHONUNBUFFERED: "1"
+    cache_volumes:
+      - nook-pip:/home/nook/.cache/pip
+    setup:
+      - pip install --user numpy pandas
+    snapshot:
+      pip: pip freeze
+    ports:
+      - "8888:8888"
+
+  c-debug:
+    description: C toolchain with gdb and valgrind
+    extends: c
+    setup:
+      - apt-get update && apt-get install -y gdb valgrind

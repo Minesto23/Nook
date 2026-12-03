@@ -1,0 +1,5 @@
+description: Java 21 (Eclipse Temurin)
+image: eclipse-temurin:21
+shell: bash
+snapshot:
+  apt: apt-mark showmanual

@@ -1,0 +1,10 @@
+description: Rust toolchain (cargo, rustc)
+image: rust:latest
+shell: bash
+env:
+  CARGO_HOME: /home/nook/.cargo
+cache_volumes:
+  - nook-cargo:/home/nook/.cargo/registry
+snapshot:
+  cargo: cargo install --list
+  apt: apt-mark showmanual

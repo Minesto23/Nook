@@ -1,0 +1,11 @@
+description: Go toolchain
+image: golang:latest
+shell: bash
+env:
+  GOMODCACHE: /home/nook/go/pkg/mod
+  GOCACHE: /home/nook/.cache/go-build
+cache_volumes:
+  - nook-gomod:/home/nook/go/pkg/mod
+  - nook-gocache:/home/nook/.cache/go-build
+snapshot:
+  apt: apt-mark showmanual

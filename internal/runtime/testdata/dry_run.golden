@@ -1,0 +1,1 @@
+docker run --rm --label nook=1 --user 1000:1000 -p 8080:8080 -v '/home/dev/my project:/workspace' -v nook-pip:/home/nook/.cache/pip -w /workspace -e HOME=/home/nook -e PYTHONUNBUFFERED=1 -it python:3-slim sh -c 'command -v bash >/dev/null 2>&1 && exec bash || exec sh'

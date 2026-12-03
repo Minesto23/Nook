@@ -1,0 +1,21 @@
+# Example project environment file (.nook.yaml)
+version: 1
+profile: python-ml
+image: python:3.12
+shell: bash
+restore: replay
+env:
+  PYTHONUNBUFFERED: "1"
+  API_TOKEN: ${API_TOKEN}
+ports:
+  - "8888:8888"
+cache_volumes:
+  - nook-pip:/home/nook/.cache/pip
+setup:
+  - apt-get update && apt-get install -y libpq-dev
+packages:
+  pip:
+    - numpy==1.26.4
+    - pandas==2.2.2
+  apt:
+    - libpq-dev

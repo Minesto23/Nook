@@ -1,0 +1,5 @@
+description: C toolchain (gcc, make)
+image: gcc:latest
+shell: bash
+snapshot:
+  apt: apt-mark showmanual

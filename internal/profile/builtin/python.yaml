@@ -1,0 +1,11 @@
+description: Python 3
+image: python:3-slim
+shell: bash
+env:
+  PYTHONUNBUFFERED: "1"
+  PIP_CACHE_DIR: /home/nook/.cache/pip
+cache_volumes:
+  - nook-pip:/home/nook/.cache/pip
+snapshot:
+  pip: pip freeze
+  apt: apt-mark showmanual
