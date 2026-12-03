@@ -7,7 +7,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/nook-cli/nook/internal/profile"
+	"github.com/Minesto23/Nook/internal/profile"
 )
 
 func (a *App) newPullCmd() *cobra.Command {

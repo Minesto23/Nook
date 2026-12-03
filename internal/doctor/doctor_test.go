@@ -10,7 +10,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/nook-cli/nook/internal/runtime"
+	"github.com/Minesto23/Nook/internal/runtime"
 )
 
 type fakeRuntime struct {

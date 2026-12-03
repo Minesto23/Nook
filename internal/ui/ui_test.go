@@ -7,8 +7,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/nook-cli/nook/internal/doctor"
-	"github.com/nook-cli/nook/internal/profile"
+	"github.com/Minesto23/Nook/internal/doctor"
+	"github.com/Minesto23/Nook/internal/profile"
 )
 
 func TestPrintProfileTable(t *testing.T) {

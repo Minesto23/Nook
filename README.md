@@ -77,14 +77,14 @@ nook python --dry-run
 ### Install with Go
 
 ```bash
-go install github.com/<your-user>/nook/cmd/nook@latest
+go install github.com/Minesto23/Nook/cmd/nook@latest
 ```
 
 ### Build from source
 
 ```bash
-git clone https://github.com/<your-user>/nook.git
-cd nook
+git clone https://github.com/Minesto23/Nook.git
+cd Nook
 go build -ldflags "-X main.version=dev" -o nook ./cmd/nook
 ```
 
@@ -408,6 +408,12 @@ Please follow [Conventional Commits](https://www.conventionalcommits.org/) (`fea
 
 ---
 
+## Author
+
+**Miguel Morales** — [@Minesto23](https://github.com/Minesto23)
+
+---
+
 ## License
 
-Licensed under the [MIT License](LICENSE).
+Licensed under the [MIT License](LICENSE) © 2026 [Miguel Morales](https://github.com/Minesto23).

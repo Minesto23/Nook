@@ -1,4 +1,4 @@
-module github.com/nook-cli/nook
+module github.com/Minesto23/Nook
 
 go 1.27.4
 

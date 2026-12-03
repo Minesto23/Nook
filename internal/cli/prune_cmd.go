@@ -5,7 +5,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/nook-cli/nook/internal/ui"
+	"github.com/Minesto23/Nook/internal/ui"
 )
 
 func (a *App) newPruneCmd() *cobra.Command {

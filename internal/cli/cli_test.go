@@ -12,9 +12,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/nook-cli/nook/internal/runtime"
-	"github.com/nook-cli/nook/internal/state"
-	"github.com/nook-cli/nook/internal/ui"
+	"github.com/Minesto23/Nook/internal/runtime"
+	"github.com/Minesto23/Nook/internal/state"
+	"github.com/Minesto23/Nook/internal/ui"
 )
 
 type mockSession struct {

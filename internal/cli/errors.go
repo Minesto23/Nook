@@ -4,9 +4,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/nook-cli/nook/internal/profile"
-	"github.com/nook-cli/nook/internal/runtime"
-	"github.com/nook-cli/nook/internal/state"
+	"github.com/Minesto23/Nook/internal/profile"
+	"github.com/Minesto23/Nook/internal/runtime"
+	"github.com/Minesto23/Nook/internal/state"
 )
 
 const (

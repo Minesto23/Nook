@@ -12,7 +12,7 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/nook-cli/nook/internal/profile"
+	"github.com/Minesto23/Nook/internal/profile"
 )
 
 const (

@@ -3,8 +3,8 @@ package cli
 import (
 	"github.com/spf13/cobra"
 
-	"github.com/nook-cli/nook/internal/config"
-	"github.com/nook-cli/nook/internal/doctor"
+	"github.com/Minesto23/Nook/internal/config"
+	"github.com/Minesto23/Nook/internal/doctor"
 )
 
 func (a *App) newDoctorCmd() *cobra.Command {

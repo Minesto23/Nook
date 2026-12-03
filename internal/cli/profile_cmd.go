@@ -13,9 +13,9 @@ import (
 	"github.com/spf13/cobra"
 	"gopkg.in/yaml.v3"
 
-	"github.com/nook-cli/nook/internal/config"
-	"github.com/nook-cli/nook/internal/profile"
-	"github.com/nook-cli/nook/internal/ui"
+	"github.com/Minesto23/Nook/internal/config"
+	"github.com/Minesto23/Nook/internal/profile"
+	"github.com/Minesto23/Nook/internal/ui"
 )
 
 func (a *App) newProfileCmd() *cobra.Command {
